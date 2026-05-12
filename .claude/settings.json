@@ -1,0 +1,13 @@
+{
+  "autoMemoryEnabled": true,
+  "permissions": {
+    "allow": [
+      "bash: npm",
+      "bash: pip",
+      "bash: python",
+      "bash: git",
+      "bash: pytest",
+      "bash: poetry"
+    ]
+  }
+}
